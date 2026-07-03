@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Morgan & Bold — Marketing for Real Estate Developers & Design Firms</title>
+<meta name="description" content="Morgan & Bold is a senior-led marketing consultancy specialising in real estate development, architecture, and design firms. We help developers sell out projects and design firms build client pipelines. Calgary, AB.">
+
+<!-- Canonical URL -->
+<link rel="canonical" href="https://www.morganandbold.com/" />
+
+<!-- Open Graph (LinkedIn, Facebook previews) -->
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://www.morganandbold.com/" />
+<meta property="og:title" content="Morgan & Bold — Marketing for Real Estate Developers & Design Firms" />
+<meta property="og:description" content="Senior-led real estate marketing consultancy. 20+ years marketing Western Canada's most prestigious real estate. Presales, lease-ups, community launches." />
+<meta property="og:image" content="https://www.morganandbold.com/og-image.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="628" />
+<meta property="og:site_name" content="Morgan & Bold" />
+<meta property="og:locale" content="en_CA" />
+
+<!-- Twitter / X Card -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Morgan & Bold — Real Estate Marketing" />
+<meta name="twitter:description" content="Senior-led marketing for real estate developers, builders, and design firms. Calgary, AB." />
+<meta name="twitter:image" content="https://www.morganandbold.com/og-image.jpg" />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,600;1,300;1,600&family=Barlow:wght@300;400;500&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+:root{
+  --slate:#1C2B35;--slate-mid:#2E4454;--slate-light:#4A6478;
+  --copper:#B87333;--copper-light:#D4944A;--copper-pale:#F2DFC8;
+  --linen:#F5F0E8;--fog:#E8E2D9;--ink:#0F1A20;--muted:#7A8A94;--white:#FDFBF8;
+  --serif:'Cormorant Garamond',Georgia,serif;
+  --cond:'Barlow Condensed',sans-serif;
+  --sans:'Barlow',sans-serif;
+}
+html{scroll-behavior:smooth;}
+body{font-family:var(--sans);background:var(--linen);color:var(--ink);overflow-x:hidden;}
+.max{max-width:1160px;margin:0 auto;}
+.eyebrow{font-family:var(--cond);font-size:11px;font-weight:700;letter-spacing:0.22em;text-transform:uppercase;color:var(--copper);margin-bottom:1.1rem;display:flex;align-items:center;gap:0.75rem;}
+.eyebrow::before{content:'';display:block;width:1.5rem;height:1px;background:var(--copper);}
+.hed{font-family:var(--serif);font-weight:300;font-style:italic;font-size:clamp(2.2rem,4.5vw,3.8rem);line-height:1.06;color:var(--slate);margin-bottom:1.25rem;}
+.hed strong{font-style:normal;font-weight:600;}
+.hed-inv{color:var(--linen);}
+.body-t{font-size:0.95rem;line-height:1.85;color:var(--slate-light);font-weight:300;margin-bottom:1.1rem;}
+.body-t strong{color:var(--slate);font-weight:500;}
+.btn-dark{font-family:var(--cond);background:var(--slate);color:var(--linen);padding:0.8rem 2rem;font-size:12px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;border:none;border-radius:1px;cursor:pointer;text-decoration:none;display:inline-block;transition:background 0.2s,transform 0.15s;}
+.btn-dark:hover{background:var(--copper);transform:translateY(-1px);}
+.btn-out{font-family:var(--cond);color:var(--slate);border:1px solid var(--slate);padding:0.8rem 2rem;font-size:12px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;border-radius:1px;text-decoration:none;display:inline-block;transition:background 0.2s,color 0.2s;}
+.btn-out:hover{background:var(--slate);color:var(--linen);}
+.btn-linen{font-family:var(--cond);background:var(--linen);color:var(--copper);padding:0.8rem 2rem;font-size:12px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;border:none;border-radius:1px;text-decoration:none;display:inline-block;transition:transform 0.15s;}
+.btn-linen:hover{transform:translateY(-2px);}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:1.1rem 3.5rem;background:rgba(245,240,232,0.95);backdrop-filter:blur(16px);border-bottom:1px solid var(--fog);}
+.nav-brand{text-decoration:none;display:flex;align-items:center;gap:10px;}
+.nav-mark{display:flex;flex-direction:column;align-items:center;gap:0;flex-shrink:0;}
+.nav-mark-box{width:32px;height:32px;border:1.5px solid var(--copper);display:flex;align-items:center;justify-content:center;gap:0;}
+.nav-mark-m{font-family:var(--cond);font-weight:700;font-size:14px;letter-spacing:0.01em;text-transform:uppercase;color:var(--slate);line-height:1;}
+.nav-mark-rule{width:1px;height:16px;background:var(--copper);margin:0 3px;}
+.nav-mark-b{font-family:var(--cond);font-weight:700;font-size:14px;letter-spacing:0.01em;text-transform:uppercase;color:var(--copper);line-height:1;}
+.nav-mark-base{width:32px;height:1px;background:var(--copper);}
+.nav-text{display:flex;flex-direction:column;gap:1px;}
+.nav-name{font-family:var(--cond);font-weight:700;font-size:13px;letter-spacing:0.1em;text-transform:uppercase;color:var(--slate);line-height:1;}
+.nav-tag{font-family:var(--cond);font-size:7px;font-weight:600;letter-spacing:0.2em;text-transform:uppercase;color:var(--copper);}
+.nav-tag .d{margin:0 3px;opacity:0.45;}
+.nav-links{display:flex;gap:2.25rem;align-items:center;}
+.nav-links a{font-family:var(--cond);font-size:11px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--slate-light);text-decoration:none;transition:color 0.2s;}
+.nav-links a:hover{color:var(--copper);}
+.nav-cta{background:var(--slate)!important;color:var(--linen)!important;padding:0.5rem 1.3rem;border-radius:1px;transition:background 0.2s!important;}
+.nav-cta:hover{background:var(--copper)!important;}
+
+/* HERO */
+.hero{min-height:100vh;display:grid;grid-template-columns:58% 42%;padding-top:4.5rem;}
+.hero-left{padding:6rem 4rem 5rem 3.5rem;display:flex;flex-direction:column;justify-content:center;border-right:1px solid var(--fog);}
+.hero-eye{font-family:var(--cond);font-size:11px;font-weight:700;letter-spacing:0.22em;text-transform:uppercase;color:var(--copper);margin-bottom:1.75rem;display:flex;align-items:center;gap:1rem;}
+.hero-eye::before{content:'';display:block;width:2.5rem;height:1px;background:var(--copper);}
+.hero-hed{font-family:var(--serif);font-weight:300;font-style:italic;font-size:clamp(3.5rem,7vw,6.2rem);line-height:0.98;color:var(--slate);margin-bottom:2.25rem;}
+.hero-hed strong{font-style:normal;font-weight:600;}
+.hero-sub{font-size:1rem;line-height:1.82;color:var(--slate-light);font-weight:300;max-width:480px;margin-bottom:2.75rem;border-left:2px solid var(--copper-pale);padding-left:1.25rem;}
+.hero-actions{display:flex;gap:1rem;align-items:center;flex-wrap:wrap;}
+.hero-right{background:var(--slate);display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden;}
+.hero-tagline{font-family:var(--cond);font-size:11px;font-weight:700;letter-spacing:0.24em;text-transform:uppercase;color:var(--copper);}
+.hero-tagline .d{margin:0 7px;opacity:0.45;}
+.hero-stats{display:flex;flex-direction:column;gap:0;margin-bottom:2rem;}
+.hstat{padding:1rem 0 1rem 1.4rem;border-left:2px solid rgba(184,115,51,0.25);border-bottom:1px solid rgba(245,240,232,0.06);transition:border-left-color 0.3s;}
+.hstat:last-child{border-bottom:none;}
+.hstat:hover{border-left-color:var(--copper);}
+.hstat-n{font-family:var(--serif);font-style:italic;font-weight:300;font-size:clamp(2.4rem,4vw,3.2rem);line-height:1;color:var(--linen);}
+.hstat-l{font-family:var(--cond);font-size:10px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:rgba(245,240,232,0.42);margin-top:4px;}
+.hero-sectors{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(245,240,232,0.08);}
+.hs{padding:0.85rem 1rem;background:rgba(245,240,232,0.04);}
+.hs-name{font-family:var(--cond);font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:rgba(245,240,232,0.6);}
+
+/* TICKER */
+.ticker{background:var(--copper);padding:0.6rem 0;overflow:hidden;white-space:nowrap;}
+.ticker-track{display:inline-flex;animation:tick 35s linear infinite;}
+.ti{font-family:var(--cond);font-size:10px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--linen);padding:0 1.4rem;display:flex;align-items:center;gap:0.9rem;}
+.tm{width:3px;height:3px;background:rgba(245,240,232,0.35);border-radius:50%;}
+@keyframes tick{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+
+/* MANIFESTO */
+.manifesto{background:var(--slate-mid);padding:4rem 3.5rem;}
+.manifesto-inner{max-width:900px;margin:0 auto;text-align:center;}
+.manifesto-hed{font-family:var(--serif);font-style:italic;font-weight:300;font-size:clamp(1.8rem,3.5vw,2.8rem);line-height:1.35;color:var(--linen);margin-bottom:1.25rem;}
+.manifesto-hed em{color:var(--copper-light);font-style:italic;}
+.manifesto-sub{font-family:var(--cond);font-size:11px;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;color:rgba(245,240,232,0.3);}
+
+/* SECTIONS */
+section{padding:6rem 3.5rem;}
+
+/* WHO WE SERVE */
+.serve{background:var(--white);}
+.serve-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start;}
+.serve-cards{display:flex;flex-direction:column;gap:1px;}
+.sc{padding:1.4rem 1.75rem;background:var(--linen);border-left:3px solid transparent;transition:border-color 0.2s,background 0.2s;cursor:default;}
+.sc:hover{border-left-color:var(--copper);background:var(--copper-pale);}
+.sc-tag{font-family:var(--cond);font-size:10px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--copper);margin-bottom:0.4rem;}
+.sc-name{font-family:var(--cond);font-size:14px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--slate);margin-bottom:0.4rem;}
+.sc-desc{font-size:0.87rem;line-height:1.7;color:var(--slate-light);font-weight:300;}
+
+/* WHAT WE DO */
+.expertise{background:var(--linen);}
+.ex-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--fog);margin-top:3rem;}
+.ex-card{background:var(--white);padding:2.25rem 2rem;display:flex;flex-direction:column;transition:background 0.25s;}
+.ex-card:hover{background:var(--slate);}
+.ex-card:hover .ex-num{color:rgba(184,115,51,0.15);}
+.ex-card:hover .ex-name{color:var(--linen);}
+.ex-card:hover .ex-desc,.ex-card:hover .ex-item{color:rgba(245,240,232,0.5);}
+.ex-card:hover .ex-il{color:var(--copper);}
+.ex-card:hover .ex-price{color:var(--copper-light);border-top-color:rgba(245,240,232,0.08);}
+.ex-num{font-family:var(--serif);font-style:italic;font-size:3.5rem;line-height:1;color:var(--fog);margin-bottom:1.25rem;transition:color 0.25s;}
+.ex-name{font-family:var(--cond);font-size:15px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--slate);margin-bottom:0.6rem;transition:color 0.25s;}
+.ex-desc{font-size:0.87rem;line-height:1.75;color:var(--slate-light);font-weight:300;flex:1;margin-bottom:1.25rem;transition:color 0.25s;}
+.ex-il{font-family:var(--cond);font-size:9px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--muted);margin-bottom:0.4rem;transition:color 0.25s;}
+.ex-item{font-size:11px;color:var(--slate-light);line-height:1.8;font-weight:300;transition:color 0.25s;}
+.ex-price{font-family:var(--cond);font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--copper);padding-top:1.1rem;border-top:1px solid var(--fog);margin-top:1.25rem;transition:all 0.25s;}
+
+/* PILLARS */
+.pillars{background:var(--slate);}
+.pillars .eyebrow{color:var(--copper);}
+.pillars-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:4rem;border-top:1px solid rgba(245,240,232,0.08);}
+.pc{padding:2.5rem 2rem;border-right:1px solid rgba(245,240,232,0.08);}
+.pc:last-child{border-right:none;}
+.pc-num{font-family:var(--serif);font-style:italic;font-size:3rem;line-height:1;color:rgba(245,240,232,0.08);margin-bottom:1.25rem;}
+.pc-icon{width:30px;height:30px;border:1px solid rgba(184,115,51,0.3);border-radius:1px;display:flex;align-items:center;justify-content:center;color:var(--copper);font-size:14px;margin-bottom:0.9rem;}
+.pc-name{font-family:var(--cond);font-size:12px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--linen);margin-bottom:0.5rem;}
+.pc-desc{font-size:0.85rem;line-height:1.75;color:rgba(245,240,232,0.42);font-weight:300;}
+.pc-proof{font-family:var(--cond);font-size:9.5px;font-weight:600;letter-spacing:0.07em;color:var(--copper);border-top:1px solid rgba(245,240,232,0.08);padding-top:0.75rem;margin-top:0.75rem;}
+
+/* RESULTS */
+.results{background:var(--white);}
+.results-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:2rem;}
+.rc{background:var(--linen);padding:2rem;border-left:3px solid var(--copper);}
+.rc-project{font-family:var(--cond);font-size:10px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--copper);margin-bottom:0.75rem;}
+.rc-quote{font-family:var(--serif);font-style:italic;font-weight:300;font-size:1.05rem;line-height:1.6;color:var(--slate);margin-bottom:1.25rem;}
+.rc-metrics{display:flex;gap:1.5rem;}
+.rcm{text-align:center;}
+.rcm-n{font-family:var(--serif);font-style:italic;font-weight:300;font-size:1.8rem;line-height:1;color:var(--copper);display:block;}
+.rcm-l{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:0.06em;font-family:var(--cond);}
+
+
+/* TRANSPARENCY */
+.transparency{background:var(--linen);}
+.trans-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start;margin-top:3rem;}
+.dash{background:var(--slate);padding:1.75rem;}
+.dash-hdr{display:flex;justify-content:space-between;align-items:center;margin-bottom:1.5rem;padding-bottom:1rem;border-bottom:1px solid rgba(245,240,232,0.08);}
+.dash-title{font-family:var(--cond);font-size:11px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--copper);}
+.dash-date{font-size:11px;color:rgba(245,240,232,0.25);font-weight:300;}
+.dash-metrics{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(245,240,232,0.05);margin-bottom:1.5rem;}
+.dm{background:var(--slate);padding:1rem;}
+.dm-val{font-family:var(--serif);font-style:italic;font-weight:300;font-size:2rem;line-height:1;color:var(--linen);}
+.dm-lbl{font-size:10px;color:rgba(245,240,232,0.35);font-weight:300;margin-top:3px;}
+.dm-delta{font-family:var(--cond);font-size:10px;font-weight:700;color:var(--copper);margin-top:4px;}
+.dash-tools{display:flex;flex-direction:column;gap:6px;}
+.dtool{display:flex;justify-content:space-between;align-items:center;padding:0.6rem 0.75rem;background:rgba(245,240,232,0.03);border-left:2px solid rgba(184,115,51,0.3);}
+.dtool-name{font-size:11px;color:rgba(245,240,232,0.6);font-weight:300;}
+.dtool-status{font-family:var(--cond);font-size:9px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--copper);}
+.tpts{display:flex;flex-direction:column;gap:1.5rem;}
+.tpt{display:flex;gap:1.25rem;align-items:flex-start;}
+.tpt-icon{width:32px;height:32px;border:1px solid var(--copper-pale);border-radius:1px;display:flex;align-items:center;justify-content:center;color:var(--copper);font-size:15px;flex-shrink:0;margin-top:2px;}
+.tpt-title{font-family:var(--cond);font-size:12px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--slate);margin-bottom:0.3rem;}
+.tpt-desc{font-size:0.87rem;line-height:1.7;color:var(--slate-light);font-weight:300;}
+
+/* APPROACH */
+.approach{background:var(--white);}
+.approach-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start;}
+.steps{display:flex;flex-direction:column;}
+.step{display:flex;gap:1.4rem;padding:1.6rem 0;border-bottom:1px solid var(--fog);}
+.step:first-child{border-top:1px solid var(--fog);}
+.step-n{font-family:var(--serif);font-style:italic;font-weight:300;font-size:2.2rem;line-height:1;color:var(--copper-pale);min-width:2rem;transition:color 0.2s;}
+.step:hover .step-n{color:var(--copper);}
+.step-title{font-family:var(--cond);font-size:13px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--slate);margin-bottom:0.35rem;}
+.step-body{font-size:0.87rem;line-height:1.75;color:var(--slate-light);font-weight:300;}
+.step-tag{display:inline-block;margin-top:0.5rem;font-family:var(--cond);font-size:9px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;padding:2px 8px;background:var(--copper-pale);color:var(--copper);border-radius:1px;}
+.aside-q{background:var(--slate);padding:2.5rem;}
+.aq-quote{font-family:var(--serif);font-style:italic;font-weight:300;font-size:1.6rem;line-height:1.4;color:var(--linen);margin-bottom:1.25rem;}
+.aq-attr{font-family:var(--cond);font-size:10px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--copper);}
+
+/* FIRM */
+.firm{background:var(--linen);}
+.firm-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start;}
+.founder-card{border-top:3px solid var(--copper);background:var(--white);padding:2.25rem;}
+.fc-name{font-family:var(--serif);font-style:italic;font-weight:300;font-size:1.8rem;color:var(--slate);margin-bottom:0.2rem;}
+.fc-role{font-family:var(--cond);font-size:10px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--copper);margin-bottom:1.25rem;}
+.fc-bio{font-size:0.88rem;line-height:1.82;color:var(--slate-light);font-weight:300;}
+.spec-lbl{font-family:var(--cond);font-size:10px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--muted);margin:2rem 0 0.75rem;}
+.spec-tags{display:flex;flex-wrap:wrap;gap:6px;}
+.spec-tag{font-family:var(--cond);font-size:10px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;padding:5px 12px;background:var(--white);color:var(--slate-light);border:1px solid var(--fog);border-radius:1px;}
+
+/* CTA */
+.cta-band{background:var(--copper);padding:5.5rem 3.5rem;display:flex;align-items:center;justify-content:space-between;gap:3rem;flex-wrap:wrap;}
+.cta-hed{font-family:var(--serif);font-weight:300;font-style:italic;font-size:clamp(2.2rem,4.5vw,3.6rem);line-height:1.06;color:var(--linen);margin-bottom:0.65rem;}
+.cta-sub{font-size:0.95rem;color:rgba(245,240,232,0.72);font-weight:300;max-width:480px;line-height:1.75;}
+.cta-right{display:flex;flex-direction:column;gap:0.85rem;align-items:flex-start;}
+.cta-det{font-size:0.84rem;color:rgba(245,240,232,0.6);}
+.cta-det a{color:var(--linen);text-decoration:none;}
+
+/* FOOTER */
+footer{background:var(--ink);padding:4rem 3.5rem 2.5rem;}
+.footer-top{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:3rem;padding-bottom:2.5rem;border-bottom:1px solid rgba(245,240,232,0.06);margin-bottom:1.75rem;}
+.fl-mark{display:flex;flex-direction:column;align-items:flex-start;gap:0;margin-bottom:0.75rem;}
+.fl-mark-box{width:40px;height:40px;border:1.5px solid var(--copper);display:flex;align-items:center;justify-content:center;gap:0;}
+.fl-mark-m{font-family:var(--cond);font-weight:700;font-size:18px;letter-spacing:0.01em;text-transform:uppercase;color:var(--linen);line-height:1;}
+.fl-mark-rule{width:1px;height:20px;background:var(--copper);margin:0 3px;}
+.fl-mark-b{font-family:var(--cond);font-weight:700;font-size:18px;letter-spacing:0.01em;text-transform:uppercase;color:var(--copper);line-height:1;}
+.fl-mark-base{width:40px;height:1.5px;background:var(--copper);}
+.fl-name{font-family:var(--cond);font-weight:700;font-size:14px;letter-spacing:0.1em;text-transform:uppercase;color:var(--linen);}
+.ft{font-family:var(--cond);font-size:8px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--copper);margin:4px 0 0.9rem;}
+.ft .d{margin:0 4px;opacity:0.4;}
+.ftagline{font-size:0.8rem;color:rgba(245,240,232,0.28);line-height:1.7;font-weight:300;}
+.fct{font-family:var(--cond);font-size:9px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:rgba(245,240,232,0.25);margin-bottom:0.9rem;}
+.fc a{display:block;font-size:0.83rem;font-weight:300;color:rgba(245,240,232,0.48);text-decoration:none;margin-bottom:0.55rem;transition:color 0.2s;}
+.fc a:hover{color:var(--copper);}
+.footer-bot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;}
+.fcopy{font-size:0.73rem;color:rgba(245,240,232,0.18);font-weight:300;}
+
+/* CONTACT */
+.contact-section{background:var(--slate);padding:6rem 3.5rem;}
+.contact-inner{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start;}
+.contact-form-wrap{background:var(--white);padding:2.25rem;}
+.contact-form-label{font-family:var(--cond);font-size:11px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--copper);margin-bottom:1.5rem;padding-bottom:1rem;border-bottom:1px solid var(--fog);}
+.contact-form-privacy{font-size:0.74rem;color:var(--muted);line-height:1.65;margin-top:0.25rem;}
+
+/* ============================================================
+   MOBILE — max-width 768px — must stay LAST in stylesheet
+   ============================================================ */
+@media(max-width:768px){
+
+  /* NAV */
+  nav{padding:0.9rem 1.25rem;}
+  .nav-links{display:none;}
+  .nav-tag{display:none;}
+
+  /* HERO — stack vertically */
+  .hero{grid-template-columns:1fr;min-height:auto;padding-top:4rem;}
+  .hero-left{padding:3rem 1.25rem 2.5rem;border-right:none;border-bottom:1px solid var(--fog);}
+  .hero-eye{font-size:10px;margin-bottom:1.25rem;}
+  .hero-hed{font-size:clamp(2.8rem,11vw,4rem);margin-bottom:1.5rem;}
+  .hero-sub{font-size:0.92rem;margin-bottom:1.25rem;max-width:100%;}
+  .hero-actions{flex-direction:column;align-items:stretch;}
+  .hero-actions .btn-dark,.hero-actions .btn-out{text-align:center;padding:0.9rem 1.5rem;display:block;}
+  .hero-right{min-height:72vw;}
+
+  /* TICKER */
+  .ticker{padding:0.5rem 0;}
+
+  /* MANIFESTO */
+  .manifesto{padding:2.5rem 1.25rem;}
+  .manifesto-hed{font-size:clamp(1.4rem,5.5vw,1.9rem);}
+
+  /* SECTIONS — global padding */
+  section{padding:3.5rem 1.25rem;}
+  .results{padding:3.5rem 1.25rem;}
+  .transparency{padding:3.5rem 1.25rem;}
+
+  /* WHO WE SERVE */
+  .serve-grid{grid-template-columns:1fr;gap:2.5rem;}
+
+  /* EXPERTISE / SERVICES */
+  .ex-grid{grid-template-columns:1fr;}
+  .exec-grid{grid-template-columns:1fr !important;}
+
+  /* PILLARS — 2 col on mobile */
+  .pillars-grid{grid-template-columns:1fr 1fr;}
+  .pc{padding:1.75rem 1.25rem;}
+
+  /* RESULTS */
+  .stat-bar{grid-template-columns:1fr 1fr !important;}
+  .project-cards{grid-template-columns:1fr !important;}
+
+  /* TRANSPARENCY */
+  .trans-grid{grid-template-columns:1fr !important;gap:2rem;}
+  .dash{padding:1.25rem;}
+  .dash-hdr{flex-direction:column;align-items:flex-start;gap:0.25rem;}
+  .dtool{flex-direction:column;align-items:flex-start;gap:0.2rem;}
+  .dtool-name{font-size:10px;}
+
+  /* APPROACH */
+  .approach-grid{grid-template-columns:1fr !important;gap:2.5rem;}
+
+  /* FIRM */
+  .firm-grid{grid-template-columns:1fr !important;gap:2rem;}
+
+  /* CTA */
+  .cta-band{padding:3rem 1.25rem;flex-direction:column;gap:2rem;}
+  .cta-right{width:100%;}
+  .cta-right .btn-linen{width:100%;text-align:center;display:block;}
+
+  /* CONTACT */
+  .contact-section{padding:3.5rem 1.25rem;}
+  .contact-inner{grid-template-columns:1fr !important;gap:2.5rem;}
+  .contact-form-wrap{padding:1.5rem;}
+
+  /* FOOTER */
+  footer{padding:3rem 1.25rem 2rem;}
+  .footer-top{grid-template-columns:1fr 1fr !important;gap:2rem;}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-brand">
+    <div class="nav-mark">
+      <div class="nav-mark-box">
+        <div class="nav-mark-m">M</div>
+        <div class="nav-mark-rule"></div>
+        <div class="nav-mark-b">B</div>
+      </div>
+      <div class="nav-mark-base"></div>
+    </div>
+    <div class="nav-text">
+      <div class="nav-name">Morgan & Bold</div>
+      <div class="nav-tag">Fractional CMO<span class="d">·</span>Real Estate<span class="d">·</span>Western Canada</div>
+    </div>
+  </a>
+  <div class="nav-links">
+    <a href="#serve">Who We Serve</a>
+    <a href="#expertise">Services</a>
+    <a href="#results">Results</a>
+    <a href="#approach">Approach</a>
+    <a href="#firm">The Firm</a>
+    <a href="#contact" class="nav-cta">Start a Conversation</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-left">
+    <div class="hero-eye">Fractional CMO · Real Estate Marketing · Calgary, AB</div>
+    <h1 class="hero-hed">
+      We sell<br>
+      projects.<br>
+      <strong>Not promises.</strong>
+    </h1>
+    <p class="hero-sub">Morgan & Bold is a senior-led real estate marketing consultancy built for Western Canada's builders and developers. We generate qualified leads, maximize every marketing dollar, and set your sales team up to close — from presale through stabilization.</p>
+    <div style="display:flex;flex-direction:column;gap:0.55rem;margin-bottom:2.5rem;">
+      <div style="display:flex;align-items:flex-start;gap:0.65rem;font-family:var(--cond);font-size:11px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--slate);"><span style="color:var(--copper);font-size:13px;flex-shrink:0;margin-top:1px;">&#10003;</span>Right audience. Right medium. Right time.</div>
+      <div style="display:flex;align-items:flex-start;gap:0.65rem;font-family:var(--cond);font-size:11px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--slate);"><span style="color:var(--copper);font-size:13px;flex-shrink:0;margin-top:1px;">&#10003;</span>Transparent reporting. One metric that matters.</div>
+      <div style="display:flex;align-items:flex-start;gap:0.65rem;font-family:var(--cond);font-size:11px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--slate);"><span style="color:var(--copper);font-size:13px;flex-shrink:0;margin-top:1px;">&#10003;</span>20 years. Every product type. Proven results.</div>
+    </div>
+    <div class="hero-actions">
+      <a href="#contact" class="btn-dark">Talk About Your Project</a>
+      <a href="#serve" class="btn-out">Who We Work With</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <img src="20220829-photos-drone-389blend_copy_2_sm.jpg" alt="BLVD Beltline aerial" onerror="this.style.display='none'" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;">
+    <div style="position:absolute;inset:0;background:linear-gradient(160deg,rgba(28,43,53,0.5) 0%,rgba(28,43,53,0.72) 55%,rgba(15,26,32,0.92) 100%);"></div>
+    <div style="position:relative;z-index:2;padding:2.5rem 3rem 3rem;display:flex;flex-direction:column;justify-content:space-between;height:100%;min-height:100%;">
+    <div class="hero-tagline" style="margin-bottom:0;">Strategy<span class="d">·</span>Disruption<span class="d">·</span>Results</div>
+    <div>
+    <div class="hero-stats">
+      <div class="hstat">
+        <div class="hstat-n">3,500+</div>
+        <div class="hstat-l">Homes sold — condos to luxury estate</div>
+      </div>
+      <div class="hstat">
+        <div class="hstat-n">40,000+</div>
+        <div class="hstat-l">Qualified leads generated</div>
+      </div>
+      <div class="hstat">
+        <div class="hstat-n">20 yrs</div>
+        <div class="hstat-l">Winnipeg to Whistler</div>
+      </div>
+    </div>
+    <div class="hero-sectors">
+      <div class="hs"><div class="hs-name">Developers</div></div>
+      <div class="hs"><div class="hs-name">Builders</div></div>
+      <div class="hs"><div class="hs-name">Multi-Family</div></div>
+      <div class="hs"><div class="hs-name">Luxury</div></div>
+    </div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span class="ti">Fractional CMO <span class="tm"></span></span>
+    <span class="ti">Presale Campaigns <span class="tm"></span></span>
+    <span class="ti">Lease-Up Strategy <span class="tm"></span></span>
+    <span class="ti">Sales Strategy <span class="tm"></span></span>
+    <span class="ti">Community Launches <span class="tm"></span></span>
+    <span class="ti">AI-Enabled Marketing <span class="tm"></span></span>
+    <span class="ti">Development Branding <span class="tm"></span></span>
+    <span class="ti">ROI & Attribution <span class="tm"></span></span>
+    <span class="ti">Buyer Lead Generation <span class="tm"></span></span>
+    <span class="ti">Digital Strategy <span class="tm"></span></span>
+    <span class="ti">Fractional CMO <span class="tm"></span></span>
+    <span class="ti">Presale Campaigns <span class="tm"></span></span>
+    <span class="ti">Lease-Up Strategy <span class="tm"></span></span>
+    <span class="ti">Sales Strategy <span class="tm"></span></span>
+    <span class="ti">Community Launches <span class="tm"></span></span>
+    <span class="ti">AI-Enabled Marketing <span class="tm"></span></span>
+    <span class="ti">Development Branding <span class="tm"></span></span>
+    <span class="ti">ROI & Attribution <span class="tm"></span></span>
+    <span class="ti">Buyer Lead Generation <span class="tm"></span></span>
+    <span class="ti">Digital Strategy <span class="tm"></span></span>
+  </div>
+</div>
+
+<!-- MANIFESTO -->
+<div class="manifesto">
+  <div class="manifesto-inner">
+    <p class="manifesto-hed">Twenty years. Over 3,500 homes sold. 40,000+ qualified leads generated. Condos, townhomes, single-family, luxury estate, multi-family rental, luxury seniors residences — <em>from Winnipeg to Whistler.</em> Morgan & Bold was built to bring that depth of senior strategic thinking directly to the developers and builders who deserve better than what most agencies can offer.</p>
+    <div class="manifesto-sub">Fractional CMO & Real Estate Marketing Consultancy · Calgary, Alberta · Serving Western Canada</div>
+  </div>
+</div>
+
+<!-- WHO WE SERVE -->
+<section class="serve" id="serve">
+  <div class="max">
+    <div class="serve-grid">
+      <div>
+        <div class="eyebrow">Who We Work With</div>
+        <h2 class="hed">Built for the people<br><strong>who build places.</strong></h2>
+        <p class="body-t">We don't work with everyone. We work with developers launching projects, builders creating communities, luxury home builders seeking premium positioning, architects growing their profile, and design firms turning their portfolio into a pipeline. These are industries where the stakes are high, the timelines are real, and generic marketing advice gets expensive fast.</p>
+        <p class="body-t"><strong>You don't need to explain your industry to us.</strong> Twenty years of marketing Western Canada's most prestigious real estate means we know the presale cycle, the lease-up playbook, the luxury buyer psychology, and what a sales centre needs to do. We've been here before — and we hit the ground running.</p>
+        <br>
+        <a href="#contact" class="btn-dark">See if we're a fit</a>
+      </div>
+      <div class="serve-cards">
+        <div class="sc">
+          <div class="sc-tag">Primary</div>
+          <div class="sc-name">Residential & Multi-Family Developers</div>
+          <p class="sc-desc">Presales, lease-ups, new community launches, condo launches, rental community marketing. This is where Morgan & Bold's deepest expertise lives — we have built the systems that move units and fill buildings.</p>
+        </div>
+        <div class="sc">
+          <div class="sc-tag">Primary</div>
+          <div class="sc-name">Commercial & Mixed-Use Developers</div>
+          <p class="sc-desc">Office, retail, and mixed-use repositioning. Tenant acquisition campaigns. Brand strategy for developments competing for premium occupants in a competitive market.</p>
+        </div>
+        <div class="sc">
+          <div class="sc-tag">Primary</div>
+          <div class="sc-name">Luxury Residential Builders</div>
+          <p class="sc-desc">High-end custom home builders and luxury condo developers require marketing that matches the calibre of their product. Premium brand positioning, aspirational photography direction, and buyer acquisition strategies built specifically for the luxury buyer — not adapted from mid-market playbooks.</p>
+        </div>
+        <div class="sc">
+          <div class="sc-tag">Adjacent</div>
+          <div class="sc-name">Architecture Firms</div>
+          <p class="sc-desc">You win projects on reputation. We help you own the market. Brand positioning, thought leadership, award submission strategy, and a lead pipeline that moves beyond referrals alone.</p>
+        </div>
+        <div class="sc">
+          <div class="sc-tag">Adjacent</div>
+          <div class="sc-name">Interior Design Firms</div>
+          <p class="sc-desc">An extraordinary portfolio deserves an extraordinary marketing system. We turn your visual work into a qualified client pipeline — positioning, social strategy, and a clear conversion path from admirer to client.</p>
+        </div>
+        <div class="sc">
+          <div class="sc-tag">Adjacent</div>
+          <div class="sc-name">Real Estate-Adjacent Professional Services</div>
+          <p class="sc-desc">Land developers, property managers, development consultants, and other professional firms operating in the built environment. If your client is a developer or the built world is your industry, we speak your language.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERTISE / SERVICES -->
+<section class="expertise" id="expertise">
+  <div class="max">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:1.5rem;flex-wrap:wrap;gap:1rem;">
+      <div>
+        <div class="eyebrow">What We Do</div>
+        <h2 class="hed">Fractional CMO first.<br><strong>Full execution when you need it.</strong></h2>
+      </div>
+      <a href="#contact" class="btn-out">Not sure which fits? Let's talk</a>
+    </div>
+    <p class="body-t" style="max-width:700px;margin-bottom:2.5rem;">My core strength is senior marketing strategy — the kind that comes from 20 years and 3,500+ homes sold across Western Canada. I embed as your strategic lead at a fraction of the cost of a full-time hire. Where full execution is required, I bring a curated network of vetted specialists and manage it all.</p>
+
+    <!-- TIER 1: FRACTIONAL CMO -->
+    <div style="margin-bottom:0.5rem;">
+      <div style="font-family:var(--cond);font-size:10px;font-weight:700;letter-spacing:0.22em;text-transform:uppercase;color:var(--copper);margin-bottom:1rem;display:flex;align-items:center;gap:0.75rem;"><span style="display:block;width:1.5rem;height:1px;background:var(--copper);"></span>Primary Offering — Fractional CMO</div>
+    </div>
+    <div class="ex-grid" style="margin-top:0;margin-bottom:3.5rem;">
+
+      <div class="ex-card">
+        <div class="ex-num">01</div>
+        <div class="ex-name">Fractional CMO — Strategic Lead</div>
+        <p class="ex-desc">Your senior marketing strategist, embedded with your team. I bring the strategic clarity, ROI accountability, and real estate market intelligence of a seasoned VP of Marketing — without the cost of a full-time hire. Ideal for developers who need senior thinking across one or more active projects.</p>
+        <div class="ex-il">What this covers</div>
+        <div class="ex-item">Marketing strategy, positioning & go-to-market planning<br>Sales strategy & buyer journey architecture<br>Digital strategy — paid, organic, CRM, analytics<br>AI-enabled marketing tactics & content at scale<br>Vendor oversight & agency management<br>ROI reporting, attribution & performance analytics<br>Board & stakeholder reporting</div>
+        
+      </div>
+
+      <div class="ex-card">
+        <div class="ex-num">02</div>
+        <div class="ex-name">Marketing Audit & Strategy Roadmap</div>
+        <p class="ex-desc">A focused 2–4 week diagnostic before a major launch or when a current campaign isn't performing. I find what's broken, identify the real opportunity, and hand you a 90-day roadmap you can act on immediately — with or without continued engagement.</p>
+        <div class="ex-il">What this covers</div>
+        <div class="ex-item">Full marketing & brand audit<br>Competitor & market positioning analysis<br>Digital strategy & channel assessment<br>Sales process & lead quality review<br>Recommended tech & vendor stack<br>90-day launch roadmap · Executive presentation</div>
+        
+      </div>
+
+      <div class="ex-card">
+        <div class="ex-num">03</div>
+        <div class="ex-name">Advisory & Consulting</div>
+        <p class="ex-desc">Strategic counsel on demand. Ideal for developers who have internal teams or agency partners but want senior real estate marketing expertise in the room — for a launch, a repositioning, a campaign review, or an ongoing monthly check-in.</p>
+        <div class="ex-il">Formats available</div>
+        <div class="ex-item">Ongoing monthly advisory retainer<br>Project-specific consulting engagements<br>Pre-launch strategy sessions<br>Campaign performance reviews<br>Sales centre & experience strategy<br>AI & digital strategy workshops</div>
+        
+      </div>
+
+    </div>
+
+    <!-- TIER 2: FULL EXECUTION -->
+    <div style="margin-bottom:1rem;">
+      <div style="font-family:var(--cond);font-size:10px;font-weight:700;letter-spacing:0.22em;text-transform:uppercase;color:var(--slate-light);margin-bottom:0.5rem;display:flex;align-items:center;gap:0.75rem;"><span style="display:block;width:1.5rem;height:1px;background:var(--slate-light);"></span>Full Execution — When You Need It Done</div>
+      <p class="body-t" style="max-width:680px;">For developers who want strategy and execution under one roof, I can assemble and manage a full specialist team — photographers, media buyers, designers, copywriters — briefed by me and accountable to one clear number.</p>
+    </div>
+    <div class="exec-grid" style="display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--fog);margin-bottom:0.5rem;">
+
+      <div class="ex-card" style="padding:1.75rem 2rem;">
+        <div class="ex-num" style="font-size:2.5rem;">04</div>
+        <div class="ex-name">Project Launch Retainer</div>
+        <p class="ex-desc">Senior strategic lead plus full campaign execution for an active development — from pre-launch through sell-out or lease-up stabilisation. Brand, campaign, vendors, reporting, all managed by me.</p>
+        <div class="ex-il">Includes</div>
+        <div class="ex-item">Project brand strategy & creative direction<br>Presale or lease-up campaign management<br>Full vendor oversight & briefing<br>Live performance dashboard</div>
+        
+      </div>
+
+      <div class="ex-card" style="padding:1.75rem 2rem;">
+        <div class="ex-num" style="font-size:2.5rem;">05</div>
+        <div class="ex-name">Campaign & Launch Sprint</div>
+        <p class="ex-desc">End-to-end campaign execution for a specific project launch, community release, or lease-up push. Strategy, vendors, campaign management, and a full attribution report on completion.</p>
+        <div class="ex-il">Includes</div>
+        <div class="ex-item">Project brand & creative brief<br>Paid digital — Meta, Google, programmatic<br>Full vendor management — brief to delivery<br>Post-campaign attribution report</div>
+        
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOUR PILLARS -->
+<section class="pillars" id="pillars">
+  <div class="max">
+    <div class="eyebrow">How We're Built</div>
+    <h2 class="hed hed-inv">Why developers choose us<br><strong style="font-style:normal;">over a traditional agency.</strong></h2>
+    <div class="pillars-grid">
+      <div class="pc">
+        <div class="pc-num">01</div>
+        <div class="pc-icon"><i class="ti ti-award" aria-hidden="true"></i></div>
+        <div class="pc-name">We know real estate</div>
+        <p class="pc-desc">Twenty years of marketing Western Canada's most prestigious real estate — high-rise lease-ups, multi-family developments, luxury homes, and community launches across Alberta and BC. You don't brief us on the industry. We brief you on what works.</p>
+        <div class="pc-proof">No ramp-up. No hand-holding. Day one, we move.</div>
+      </div>
+      <div class="pc">
+        <div class="pc-num">02</div>
+        <div class="pc-icon"><i class="ti ti-feather" aria-hidden="true"></i></div>
+        <div class="pc-name">Lean by design</div>
+        <p class="pc-desc">No fixed team billing whether they're active or not. No overhead passed back to you. We assemble exactly the specialists your project requires — photographers, media buyers, copywriters — and release them when the work is done.</p>
+        <div class="pc-proof">Your budget goes to buyers — not our operating costs.</div>
+      </div>
+      <div class="pc">
+        <div class="pc-num">03</div>
+        <div class="pc-icon"><i class="ti ti-cpu" aria-hidden="true"></i></div>
+        <div class="pc-name">Tech & AI forward</div>
+        <p class="pc-desc">AI-assisted content at scale. Predictive lead scoring. Attribution modelling that tells you which channels are actually driving buyer registrations. Technology handles the volume. Senior thinking handles the strategy.</p>
+        <div class="pc-proof">More output. Lower cost. Faster results.</div>
+      </div>
+      <div class="pc">
+        <div class="pc-num">04</div>
+        <div class="pc-icon"><i class="ti ti-eye" aria-hidden="true"></i></div>
+        <div class="pc-name">You see everything</div>
+        <p class="pc-desc">Live dashboard from week one. Every tool named. Every dollar tracked. One metric that matters: cost per qualified buyer lead. No black-box reporting. No 40-slide decks full of impressions. The truth, updated daily.</p>
+        <div class="pc-proof">Cost per qualified buyer lead. That's the number.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESULTS -->
+<section class="results" id="results">
+  <div class="max">
+    <div class="eyebrow">Track Record</div>
+    <h2 class="hed">Sold out. Leased up.<br><strong>Numbers that prove it.</strong></h2>
+    <p class="body-t" style="max-width:620px;margin-bottom:2.5rem;">Twenty years of results across every real estate asset class — condos, townhomes, single-family, luxury estate, multi-family rental, and luxury seniors residences, from Winnipeg to Whistler.</p>
+
+    <!-- Aggregate stat bar -->
+    <div class="stat-bar" style="display:grid;grid-template-columns:repeat(4,1fr);gap:2px;background:var(--fog);margin-bottom:4rem;">
+      <div style="background:var(--slate);padding:2.25rem 2rem;">
+        <div style="font-family:var(--serif);font-style:italic;font-weight:300;font-size:clamp(2rem,3vw,2.8rem);line-height:1;color:var(--linen);margin-bottom:0.5rem;">3,500+</div>
+        <div style="font-family:var(--cond);font-size:10px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:rgba(245,240,232,0.4);line-height:1.5;">Homes sold — condos to luxury estate</div>
+      </div>
+      <div style="background:var(--slate);padding:2.25rem 2rem;">
+        <div style="font-family:var(--serif);font-style:italic;font-weight:300;font-size:clamp(2rem,3vw,2.8rem);line-height:1;color:var(--linen);margin-bottom:0.5rem;">40,000+</div>
+        <div style="font-family:var(--cond);font-size:10px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:rgba(245,240,232,0.4);line-height:1.5;">Qualified leads generated</div>
+      </div>
+      <div style="background:var(--slate);padding:2.25rem 2rem;">
+        <div style="font-family:var(--serif);font-style:italic;font-weight:300;font-size:clamp(2rem,3vw,2.8rem);line-height:1;color:var(--linen);margin-bottom:0.5rem;">3,600</div>
+        <div style="font-family:var(--cond);font-size:10px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:rgba(245,240,232,0.4);line-height:1.5;">New leases · 3 years · 5 properties</div>
+      </div>
+      <div style="background:var(--slate);padding:2.25rem 2rem;">
+        <div style="font-family:var(--serif);font-style:italic;font-weight:300;font-size:clamp(2rem,3vw,2.8rem);line-height:1;color:var(--linen);margin-bottom:0.5rem;">10,000</div>
+        <div style="font-family:var(--cond);font-size:10px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:rgba(245,240,232,0.4);line-height:1.5;">Property tours generated</div>
+      </div>
+    </div>
+
+    <!-- 3 photo project cards -->
+    <div class="project-cards" style="display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--fog);">
+
+      <div style="background:var(--linen);display:flex;flex-direction:column;overflow:hidden;">
+        <div style="width:100%;aspect-ratio:3/2;overflow:hidden;background:var(--slate-mid);">
+          <img src="0B3A4172blend_copy_2_sm.jpg" alt="BLVD Beltline lobby" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.6s;" onmouseover="this.style.transform='scale(1.04)'" onmouseout="this.style.transform='scale(1)'" onerror="this.parentElement.style.minHeight='200px'">
+        </div>
+        <div style="padding:1.75rem 1.75rem 2rem;flex:1;display:flex;flex-direction:column;">
+          <div style="font-family:var(--cond);font-size:9px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--copper);margin-bottom:0.6rem;">Multi-Family Rental · Calgary, AB</div>
+          <div style="font-family:var(--cond);font-size:14px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:var(--slate);margin-bottom:0.75rem;">BLVD Beltline</div>
+          <p style="font-size:0.87rem;line-height:1.72;color:var(--slate-light);font-weight:300;flex:1;">Full lease-up for a two-tower rental community in Calgary's most competitive submarket. Built the digital lead architecture, buyer nurture system, and brand identity that drove consistent qualified traffic from launch through stabilization.</p>
+          <div style="display:flex;gap:2rem;margin-top:1.25rem;padding-top:1.1rem;border-top:1px solid var(--fog);">
+            <div><span style="font-family:var(--serif);font-style:italic;font-weight:300;font-size:1.5rem;line-height:1;color:var(--copper);display:block;">Full</span><span style="font-family:var(--cond);font-size:9px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:var(--muted);">Lease-up achieved</span></div>
+            <div><span style="font-family:var(--serif);font-style:italic;font-weight:300;font-size:1.5rem;line-height:1;color:var(--copper);display:block;">2</span><span style="font-family:var(--cond);font-size:9px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:var(--muted);">Tower community</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div style="background:var(--linen);display:flex;flex-direction:column;overflow:hidden;">
+        <div style="width:100%;aspect-ratio:3/2;overflow:hidden;background:var(--slate-mid);">
+          <img src="001A4521_sm.jpg" alt="Citizen on Jasper exterior" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.6s;" onmouseover="this.style.transform='scale(1.04)'" onmouseout="this.style.transform='scale(1)'" onerror="this.parentElement.style.minHeight='200px'">
+        </div>
+        <div style="padding:1.75rem 1.75rem 2rem;flex:1;display:flex;flex-direction:column;">
+          <div style="font-family:var(--cond);font-size:9px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--copper);margin-bottom:0.6rem;">High-Rise Rental · Edmonton, AB</div>
+          <div style="font-family:var(--cond);font-size:14px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:var(--slate);margin-bottom:0.75rem;">Citizen on Jasper</div>
+          <p style="font-size:0.87rem;line-height:1.72;color:var(--slate-light);font-weight:300;flex:1;">36-storey rental tower lease-up in downtown Edmonton. Led the full marketing programme — brand, digital strategy, lead generation, and tenant nurture systems — across a multi-phase release in a rapidly evolving urban core.</p>
+          <div style="display:flex;gap:2rem;margin-top:1.25rem;padding-top:1.1rem;border-top:1px solid var(--fog);">
+            <div><span style="font-family:var(--serif);font-style:italic;font-weight:300;font-size:1.5rem;line-height:1;color:var(--copper);display:block;">36</span><span style="font-family:var(--cond);font-size:9px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:var(--muted);">Storeys</span></div>
+            <div><span style="font-family:var(--serif);font-style:italic;font-weight:300;font-size:1.5rem;line-height:1;color:var(--copper);display:block;">Multi-phase</span><span style="font-family:var(--cond);font-size:9px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:var(--muted);">Staged release strategy</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div style="background:var(--linen);display:flex;flex-direction:column;overflow:hidden;">
+        <div style="width:100%;aspect-ratio:3/2;overflow:hidden;background:var(--slate-mid);">
+          <img src="20220829-photos-drone-416blend_copy_2_sm.jpg" alt="Calgary residential communities aerial" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.6s;" onmouseover="this.style.transform='scale(1.04)'" onmouseout="this.style.transform='scale(1)'" onerror="this.parentElement.style.minHeight='200px'">
+        </div>
+        <div style="padding:1.75rem 1.75rem 2rem;flex:1;display:flex;flex-direction:column;">
+          <div style="font-family:var(--cond);font-size:9px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--copper);margin-bottom:0.6rem;">For-Sale Communities · Calgary, AB</div>
+          <div style="font-family:var(--cond);font-size:14px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:var(--slate);margin-bottom:0.75rem;">Calgary Residential Communities</div>
+          <p style="font-size:0.87rem;line-height:1.72;color:var(--slate-light);font-weight:300;flex:1;">17 residential communities across multiple phases — single-family, townhome, and move-up product. Consistent presale absorption, buyer pipeline ownership, and community brands that moved product ahead of schedule.</p>
+          <div style="display:flex;gap:2rem;margin-top:1.25rem;padding-top:1.1rem;border-top:1px solid var(--fog);">
+            <div><span style="font-family:var(--serif);font-style:italic;font-weight:300;font-size:1.5rem;line-height:1;color:var(--copper);display:block;">17</span><span style="font-family:var(--cond);font-size:9px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:var(--muted);">Communities marketed</span></div>
+            <div><span style="font-family:var(--serif);font-style:italic;font-weight:300;font-size:1.5rem;line-height:1;color:var(--copper);display:block;">Multi-phase</span><span style="font-family:var(--cond);font-size:9px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:var(--muted);">Staged presale releases</span></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TRANSPARENCY -->
+<section class="transparency" id="transparency">
+  <div class="max">
+    <div class="eyebrow">Radical Transparency</div>
+    <h2 class="hed">You know exactly<br><strong>what's working.</strong></h2>
+    <div class="trans-grid">
+      <div class="dash">
+        <div class="dash-hdr">
+          <div class="dash-title">Morgan & Bold — Project Dashboard</div>
+          <div class="dash-date">Live · Updated daily</div>
+        </div>
+        <div class="dash-metrics">
+          <div class="dm"><div class="dm-val">$34</div><div class="dm-lbl">Cost per qualified buyer lead</div><div class="dm-delta">↓ 28% vs last month</div></div>
+          <div class="dm"><div class="dm-val">218</div><div class="dm-lbl">Qualified registrations</div><div class="dm-delta">↑ 41% vs last month</div></div>
+          <div class="dm"><div class="dm-val">6.8×</div><div class="dm-lbl">Return on ad spend</div><div class="dm-delta">↑ 1.1× vs last month</div></div>
+          <div class="dm"><div class="dm-val">$7.4k</div><div class="dm-lbl">Total media spend</div><div class="dm-delta">On budget</div></div>
+        </div>
+        <div class="dash-tools">
+          <div class="dtool"><div class="dtool-name">Meta Ads — Buyer prospecting & retargeting</div><div class="dtool-status">Active · $3,800</div></div>
+          <div class="dtool"><div class="dtool-name">Google Ads — Search & Performance Max</div><div class="dtool-status">Active · $2,400</div></div>
+          <div class="dtool"><div class="dtool-name">HubSpot — Buyer nurture & registration flow</div><div class="dtool-status">Active · 3 flows</div></div>
+          <div class="dtool"><div class="dtool-name">AI content — Project social & blog</div><div class="dtool-status">Active · 14 pieces</div></div>
+        </div>
+      </div>
+      <div class="tpts">
+        <div class="tpt">
+          <div class="tpt-icon"><i class="ti ti-tool" aria-hidden="true"></i></div>
+          <div>
+            <div class="tpt-title">Every tool named and justified</div>
+            <p class="tpt-desc">From day one you receive a full list of every tool in your project's marketing stack — what it does, what it costs, and what result it's accountable for. No bundled surprises.</p>
+          </div>
+        </div>
+        <div class="tpt">
+          <div class="tpt-icon"><i class="ti ti-chart-bar" aria-hidden="true"></i></div>
+          <div>
+            <div class="tpt-title">One number that matters</div>
+            <p class="tpt-desc">Cost per qualified buyer or tenant lead — updated daily. Not impressions. Not reach. The metric that tells you whether your marketing budget is actually working.</p>
+          </div>
+        </div>
+        <div class="tpt">
+          <div class="tpt-icon"><i class="ti ti-refresh" aria-hidden="true"></i></div>
+          <div>
+            <div class="tpt-title">Monthly stack audit</div>
+            <p class="tpt-desc">Every tool, every spend line, reviewed together each month. What's not earning its cost gets cut. What's driving registrations gets scaled. You're in that conversation every time.</p>
+          </div>
+        </div>
+        <div class="tpt">
+          <div class="tpt-icon"><i class="ti ti-lock-open" aria-hidden="true"></i></div>
+          <div>
+            <div class="tpt-title">Your data, always yours</div>
+            <p class="tpt-desc">All platforms, all analytics, all buyer data — owned by you from day one. If the engagement ends, you leave with everything. No data held hostage.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- APPROACH -->
+<section class="approach" id="approach">
+  <div class="max">
+    <div class="approach-grid">
+      <div>
+        <div class="eyebrow">How We Work</div>
+        <h2 class="hed">Fast to activate.<br><strong>Focused on results.</strong></h2>
+        <div class="steps">
+          <div class="step"><div class="step-n">1</div><div>
+            <div class="step-title">Project discovery</div>
+            <p class="step-body">A frank conversation about your project, your timeline, your current marketing, and where the gaps are. We ask the hard questions. If we're not the right fit for this project, we'll say so.</p>
+            <span class="step-tag">No cost · No obligation</span>
+          </div></div>
+          <div class="step"><div class="step-n">2</div><div>
+            <div class="step-title">Scoped proposal</div>
+            <p class="step-body">A proposal built specifically for your project — clear strategy, clear vendor plan, clear deliverables. You know exactly what you're getting before you sign anything.</p>
+            <span class="step-tag">Full transparency on scope</span>
+          </div></div>
+          <div class="step"><div class="step-n">3</div><div>
+            <div class="step-title">Fast activation</div>
+            <p class="step-body">We're operational within days. Specialists briefed. Dashboard live. Campaign architecture built. No six-week onboarding. Real estate moves fast — so do we.</p>
+            <span class="step-tag">Dashboard live from week one</span>
+          </div></div>
+          <div class="step"><div class="step-n">4</div><div>
+            <div class="step-title">Optimise to sold out</div>
+            <p class="step-body">Monthly reviews on cost per lead, channel performance, and registration velocity. We adjust constantly — based on what the data is telling us, not gut feel or habit.</p>
+            <span class="step-tag">One clear number, every month</span>
+          </div></div>
+        </div>
+      </div>
+      <div>
+        <div class="aside-q">
+          <p class="aq-quote">"The best real estate marketing isn't about reach. It's about finding the right buyer, at the right moment, with the right message — and making the path to registration effortless."</p>
+          <div class="aq-attr">Morgan & Bold — Our philosophy</div>
+        </div>
+        <div style="margin-top:1rem;">
+          <div style="font-family:var(--cond);font-size:10px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--muted);margin-bottom:0.75rem;">Technology we deploy on every project</div>
+          <div style="display:flex;flex-direction:column;gap:0;">
+            <div style="display:flex;align-items:center;gap:0.75rem;padding:0.6rem 0;border-bottom:1px solid var(--fog);"><div style="width:6px;height:6px;border-radius:50%;background:var(--copper);flex-shrink:0;"></div><div style="font-size:12px;color:var(--slate);font-weight:400;flex:1;">AI-assisted content & buyer communications</div><div style="font-size:11px;color:var(--muted);">Speed at scale</div></div>
+            <div style="display:flex;align-items:center;gap:0.75rem;padding:0.6rem 0;border-bottom:1px solid var(--fog);"><div style="width:6px;height:6px;border-radius:50%;background:var(--copper);flex-shrink:0;"></div><div style="font-size:12px;color:var(--slate);font-weight:400;flex:1;">Buyer lead scoring & qualification</div><div style="font-size:11px;color:var(--muted);">Better prospects</div></div>
+            <div style="display:flex;align-items:center;gap:0.75rem;padding:0.6rem 0;border-bottom:1px solid var(--fog);"><div style="width:6px;height:6px;border-radius:50%;background:var(--copper);flex-shrink:0;"></div><div style="font-size:12px;color:var(--slate);font-weight:400;flex:1;">HubSpot buyer nurture & registration flows</div><div style="font-size:11px;color:var(--muted);">Convert & retain</div></div>
+            <div style="display:flex;align-items:center;gap:0.75rem;padding:0.6rem 0;border-bottom:1px solid var(--fog);"><div style="width:6px;height:6px;border-radius:50%;background:var(--copper);flex-shrink:0;"></div><div style="font-size:12px;color:var(--slate);font-weight:400;flex:1;">Full attribution modelling</div><div style="font-size:11px;color:var(--muted);">True ROI</div></div>
+            <div style="display:flex;align-items:center;gap:0.75rem;padding:0.6rem 0;"><div style="width:6px;height:6px;border-radius:50%;background:var(--copper);flex-shrink:0;"></div><div style="font-size:12px;color:var(--slate);font-weight:400;flex:1;">Live project performance dashboard</div><div style="font-size:11px;color:var(--muted);">Daily clarity</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- THE FIRM -->
+<section class="firm" id="firm">
+  <div class="max">
+    <div class="firm-grid">
+      <div>
+        <div class="eyebrow">The Firm</div>
+        <h2 class="hed">Senior leadership.<br><strong>Specialist depth.</strong></h2>
+        <p class="body-t">Morgan & Bold is built on a model shaped by how real estate projects actually work: <strong>senior strategic leadership from someone who knows the industry, supported by a curated network of specialists assembled specifically for your project and released when the work is done.</strong></p>
+        <p class="body-t">We're not a body shop. We're not a generalist agency trying to learn real estate on your dime. We're a firm with deep roots in development marketing — presales, lease-ups, community launches — and the specialist network to execute at the highest level.</p>
+        <p class="body-t">As the firm grows, so does the bench. The model stays the same: right people, right project, right time.</p>
+        <div class="spec-lbl">Specialist network — real estate focused</div>
+        <div class="spec-tags">
+          <span class="spec-tag">Development Photographers</span>
+          <span class="spec-tag">Paid Media Buyers</span>
+          <span class="spec-tag">Real Estate Copywriters</span>
+          <span class="spec-tag">Web Developers</span>
+          <span class="spec-tag">Video & Virtual Tour</span>
+          <span class="spec-tag">Renderings & 3D</span>
+          <span class="spec-tag">PR & Media Relations</span>
+          <span class="spec-tag">CRM & Marketing Ops</span>
+          <span class="spec-tag">SEO & Content</span>
+          <span class="spec-tag">Brand & Graphic Design</span>
+        </div>
+      </div>
+      <div>
+        <div style="width:100%;overflow:hidden;margin-bottom:1.5rem;">
+          <img src="001A9785blend_sm.jpg" alt="Citizen on Jasper — luxury amenity lounge" loading="lazy" style="width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center top;display:block;" onerror="this.parentElement.style.display='none'">
+        </div>
+        <div class="founder-card">
+          <div class="fc-name">Shannon Morgan</div>
+          <div class="fc-role">Founder & Principal Strategist</div>
+          <p class="fc-bio">Shannon brings 20+ years of experience marketing Western Canada's most prestigious real estate — high-rise rental lease-ups, multi-family presales, luxury estate homes, new community launches, and luxury seniors residences, from Winnipeg to Whistler across Alberta, BC, Saskatchewan, and Manitoba.<br><br>Over two decades she has supported the sale of more than 3,500 homes, generated 40,000+ qualified leads, delivered 10,000 property tours, and signed 3,600 new leases across five rental properties in three years. She has led the marketing and lease-up of two luxury seniors residences and launched 17 residential communities for one of Calgary's most active for-sale developers.<br><br>Most recently, Shannon led the multi-family marketing programme at ONE Properties, one of Alberta's most respected residential developers — overseeing the marketing strategy for BLVD Beltline and Citizen on Jasper among others.<br><br>She founded Morgan & Bold to bring that calibre of senior strategic thinking directly to developers and builders as a Fractional CMO — without the agency overhead, without the junior hand-offs, and without the black-box reporting that has burned so many clients before.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+  <div class="max">
+    <div class="contact-inner">
+      <div>
+        <div class="eyebrow" style="color:var(--copper);">Get In Touch</div>
+        <h2 class="hed hed-inv">Have a project<br><strong style="font-style:normal;">that needs to move?</strong></h2>
+        <p style="font-size:0.95rem;color:rgba(245,240,232,0.65);font-weight:300;line-height:1.8;max-width:440px;margin-bottom:2rem;">We take on a select number of project engagements each quarter — not because we can't scale, but because every project deserves the full attention of the firm. If you have a presale, a lease-up, or a launch coming, let's talk now.</p>
+        <div style="display:flex;flex-direction:column;gap:0.85rem;">
+          <a href="tel:5878960162" style="display:flex;align-items:center;gap:0.9rem;text-decoration:none;color:rgba(245,240,232,0.72);font-size:0.9rem;font-weight:300;">587-896-0162</a>
+          <a href="mailto:hello@morganandbold.com" style="display:flex;align-items:center;gap:0.9rem;text-decoration:none;color:rgba(245,240,232,0.72);font-size:0.9rem;font-weight:300;">hello@morganandbold.com</a>
+          <div style="display:flex;align-items:center;gap:0.9rem;color:rgba(245,240,232,0.45);font-size:0.85rem;font-weight:300;">Calgary, AB &middot; Serving Western Canada</div>
+        </div>
+      </div>
+      <div class="contact-form-wrap">
+        <div class="contact-form-label">Tell us about your project</div>
+        <form id="contactForm" name="project-inquiry" method="POST" data-netlify="true" data-netlify-recaptcha="true" netlify-honeypot="bot-field" onsubmit="return handleContactSubmit(event)">
+          <input type="hidden" name="form-name" value="project-inquiry">
+          <p style="display:none;"><label>Don't fill this out if you're human: <input name="bot-field"></label></p>
+          <div style="display:flex;flex-direction:column;gap:1.1rem;">
+            <div>
+              <label for="cf-name" style="display:block;font-family:var(--cond);font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--slate-light);margin-bottom:0.4rem;">Name</label>
+              <input id="cf-name" name="name" type="text" required style="width:100%;padding:0.75rem 0.9rem;border:1px solid var(--fog);background:var(--linen);font-family:var(--sans);font-size:0.9rem;color:var(--slate);border-radius:1px;">
+            </div>
+            <div>
+              <label for="cf-email" style="display:block;font-family:var(--cond);font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--slate-light);margin-bottom:0.4rem;">Email</label>
+              <input id="cf-email" name="email" type="email" required style="width:100%;padding:0.75rem 0.9rem;border:1px solid var(--fog);background:var(--linen);font-family:var(--sans);font-size:0.9rem;color:var(--slate);border-radius:1px;">
+            </div>
+            <div>
+              <label for="cf-company" style="display:block;font-family:var(--cond);font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--slate-light);margin-bottom:0.4rem;">Company</label>
+              <input id="cf-company" name="company" type="text" style="width:100%;padding:0.75rem 0.9rem;border:1px solid var(--fog);background:var(--linen);font-family:var(--sans);font-size:0.9rem;color:var(--slate);border-radius:1px;">
+            </div>
+            <div>
+              <label for="cf-type" style="display:block;font-family:var(--cond);font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--slate-light);margin-bottom:0.4rem;">Project Type</label>
+              <select id="cf-type" name="project_type" style="width:100%;padding:0.75rem 0.9rem;border:1px solid var(--fog);background:var(--linen);font-family:var(--sans);font-size:0.9rem;color:var(--slate);border-radius:1px;">
+                <option value="">Select one</option>
+                <option value="fractional-cmo">Fractional CMO</option>
+                <option value="marketing-audit">Marketing Audit & Strategy Roadmap</option>
+                <option value="advisory">Advisory & Consulting</option>
+                <option value="launch-retainer">Project Launch Retainer</option>
+                <option value="campaign-sprint">Campaign & Launch Sprint</option>
+                <option value="not-sure">Not sure yet</option>
+              </select>
+            </div>
+            <div>
+              <label for="cf-message" style="display:block;font-family:var(--cond);font-size:10px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--slate-light);margin-bottom:0.4rem;">Tell us about your project</label>
+              <textarea id="cf-message" name="message" rows="4" style="width:100%;padding:0.75rem 0.9rem;border:1px solid var(--fog);background:var(--linen);font-family:var(--sans);font-size:0.9rem;color:var(--slate);border-radius:1px;resize:vertical;"></textarea>
+            </div>
+            <div data-netlify-recaptcha="true" style="margin-top:0.2rem;"></div>
+            <button type="submit" class="btn-dark" style="border:none;width:100%;cursor:pointer;">Submit</button>
+            <div id="cf-status" style="font-size:0.85rem;font-weight:500;min-height:1.2em;"></div>
+            <p class="contact-form-privacy">By submitting this form, you agree to be contacted by Morgan & Bold regarding your project. Your information is collected solely for the purpose of responding to your inquiry and is never sold or shared with third parties.</p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div>
+      <div class="fl-mark">
+        <div class="fl-mark-box">
+          <div class="fl-mark-m">M</div>
+          <div class="fl-mark-rule"></div>
+          <div class="fl-mark-b">B</div>
+        </div>
+        <div class="fl-mark-base"></div>
+      </div>
+      <div class="fl-name">Morgan & Bold</div>
+      <div class="ft">Strategy<span class="d">·</span>Disruption<span class="d">·</span>Results</div>
+      <p class="ftagline">Fractional CMO · 20+ years marketing Western Canada's most prestigious real estate.<br>3,500+ homes sold · 40,000+ leads generated · Winnipeg to Whistler<br>Senior-led. Lean. Transparent.<br>Calgary, Alberta. Serving Western Canada.</p>
+    </div>
+    <div class="fc">
+      <div class="fct">Services</div>
+      <a href="#expertise">Fractional CMO</a>
+      <a href="#expertise">Marketing Audit & Roadmap</a>
+      <a href="#expertise">Advisory & Consulting</a>
+      <a href="#expertise">Project Launch Retainer</a>
+      <a href="#expertise">Campaign & Launch Sprint</a>
+    </div>
+    <div class="fc">
+      <div class="fct">Who We Serve</div>
+      <a href="#serve">Residential Developers</a>
+      <a href="#serve">Commercial Developers</a>
+      <a href="#serve">Architecture Firms</a>
+      <a href="#serve">Interior Design Firms</a>
+    </div>
+    <div class="fc">
+      <div class="fct">Connect</div>
+      <a href="mailto:hello@morganandbold.com">hello@morganandbold.com</a>
+      <a href="tel:5878960162">587-896-0162</a>
+      <a href="https://www.linkedin.com/company/morgan-and-bold" target="_blank">LinkedIn</a>
+      <a href="https://www.morganandbold.com">morganandbold.com</a>
+    </div>
+  </div>
+  <div class="footer-bot">
+    <div class="fcopy">© 2026 Morgan & Bold. All rights reserved.</div>
+    <div class="fcopy">Calgary, Alberta, Canada</div>
+  </div>
+</footer>
+
+<script>
+function handleContactSubmit(e){
+  e.preventDefault();
+  const form = document.getElementById('contactForm');
+  const name = document.getElementById('cf-name').value.trim();
+  const email = document.getElementById('cf-email').value.trim();
+  const status = document.getElementById('cf-status');
+
+  if(!name || !email || !email.includes('@')){
+    status.style.color = '#D4944A';
+    status.textContent = 'Please enter your name and a valid email address.';
+    return false;
+  }
+
+  const recaptchaResponse = form.querySelector('textarea[name="g-recaptcha-response"]');
+  if(recaptchaResponse && !recaptchaResponse.value){
+    status.style.color = '#D4944A';
+    status.textContent = 'Please complete the reCAPTCHA before submitting.';
+    return false;
+  }
+
+  const formData = new FormData(form);
+  const submitBtn = form.querySelector('button[type="submit"]');
+  submitBtn.disabled = true;
+  submitBtn.textContent = 'Sending...';
+
+  fetch('/', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+    body: new URLSearchParams(formData).toString()
+  })
+  .then(() => {
+    status.style.color = '#B87333';
+    status.textContent = "Thank you — we'll be in touch shortly.";
+    form.reset();
+    submitBtn.textContent = 'Submit';
+    submitBtn.disabled = false;
+  })
+  .catch(() => {
+    status.style.color = '#D4944A';
+    status.textContent = 'Something went wrong — please email us directly at hello@morganandbold.com';
+    submitBtn.textContent = 'Submit';
+    submitBtn.disabled = false;
+  });
+
+  return false;
+}
+</script>
+
+</body>
+</html>
